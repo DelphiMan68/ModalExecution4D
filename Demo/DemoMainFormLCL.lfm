@@ -1,0 +1,20 @@
+object LazarusMainFormInstance: TDemoMainFormLCL
+  Left = 320
+  Height = 260
+  Top = 180
+  Width = 520
+  Caption = 'ModalExecution4D - Lazarus Demo'
+  ClientHeight = 260
+  ClientWidth = 520
+  Position = poScreenCenter
+  LCLVersion = '3.0.0.0'
+  object RunButton: TButton
+    Left = 24
+    Height = 36
+    Top = 24
+    Width = 220
+    Caption = 'Run background operation'
+    OnClick = RunButtonClick
+    TabOrder = 0
+  end
+end

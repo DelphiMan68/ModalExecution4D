@@ -1,0 +1,14 @@
+*.dcu
+*.ppu
+*.o
+*.or
+*.compiled
+*.identcache
+*.local
+*.lps
+*.bak
+__history__/
+lib/
+Win32/
+Win64/
+Linux/
